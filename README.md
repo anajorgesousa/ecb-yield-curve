@@ -16,7 +16,7 @@ The daily data cover 6 September 2004 to 3 December 2026 (5,688 trading days, no
 ## Notebooks
 
 1. `01_ecb_data.ipynb` – downloads the series with Python (requests and pandas), keeps the last trading day of each month, plots the curve on four dates and saves the data in `data/`.
-2. `02_svensson.ipynb` – writes the Svensson formula, checks it against the published spot rates and fits the six parameters for November 2026 by least squares, first from a simple starting point and then from a grid of starting points.
+2. `02_svensson.ipynb` – writes the Svensson formula, checks it against the published spot rates and fits the six parameters for November 2026 by least squares, first from a simple starting point and then from a grid of starting points, with charts of the fitted curve and of the error at each maturity.
 3. `03_recalibration.ipynb` – fits the model in all 267 months, compares the fitted parameters with the ECB's and compares the fit with the Nelson-Siegel model.
 
 The functions used in notebook 03 are in `yield_curve.py`, and `test_yield_curve.py` tests them with pytest.
